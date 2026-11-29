@@ -322,7 +322,9 @@
 :do { add address=14.215.192.0-14.215.215.255 list=region_GuangDong comment="广东 佛山 电信" } on-error={}
 :do { add address=14.215.216.0-14.215.216.255 list=region_GuangDong comment="广东 珠海 电信" } on-error={}
 :do { add address=14.215.217.0-14.215.255.255 list=region_GuangDong comment="广东 佛山 电信" } on-error={}
-:do { add address=14.216.0.0-14.222.254.255 list=region_GuangDong comment="广东 东莞 电信" } on-error={}
+:do { add address=14.216.0.0-14.219.99.255 list=region_GuangDong comment="广东 东莞 电信" } on-error={}
+:do { add address=14.219.100.0-14.219.109.255 list=region_GuangDong comment="广东 广州 电信" } on-error={}
+:do { add address=14.219.110.0-14.222.254.255 list=region_GuangDong comment="广东 东莞 电信" } on-error={}
 :do { add address=14.222.255.0-14.222.255.255 list=region_GuangDong comment="广东 揭阳 电信" } on-error={}
 :do { add address=14.223.0.0-14.223.255.255 list=region_GuangDong comment="广东 佛山 电信" } on-error={}
 :do { add address=17.81.8.0-17.81.9.255 list=region_GuangDong comment="广东 东莞 未知" } on-error={}
@@ -3135,7 +3137,6 @@
 :do { add address=123.49.192.0-123.49.192.255 list=region_GuangDong comment="广东 阳江 铁通" } on-error={}
 :do { add address=123.49.193.0-123.49.193.255 list=region_GuangDong comment="广东 东莞 铁通" } on-error={}
 :do { add address=123.49.194.0-123.49.194.255 list=region_GuangDong comment="广东 汕头 铁通" } on-error={}
-:do { add address=123.49.195.0-123.49.195.255 list=region_GuangDong comment="广东 湛江 铁通" } on-error={}
 :do { add address=123.49.196.0-123.49.198.255 list=region_GuangDong comment="广东 韶关 铁通" } on-error={}
 :do { add address=123.49.199.0-123.49.199.255 list=region_GuangDong comment="广东 汕头 铁通" } on-error={}
 :do { add address=123.49.200.0-123.49.236.255 list=region_GuangDong comment="广东 广州 铁通" } on-error={}

@@ -278,6 +278,7 @@
 :do { add address=43.180.192.0-43.180.223.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
 :do { add address=43.180.240.0-43.180.255.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
 :do { add address=43.195.0.0-43.195.21.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
+:do { add address=43.195.32.0-43.195.47.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
 :do { add address=43.195.128.0-43.196.255.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
 :do { add address=43.224.44.0-43.224.47.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
 :do { add address=43.224.72.0-43.224.75.255 list=region_BeiJing comment="北京 未知 联通" } on-error={}
@@ -1391,7 +1392,8 @@
 :do { add address=117.129.66.0-117.130.255.255 list=region_BeiJing comment="北京 未知 移动" } on-error={}
 :do { add address=117.132.128.0-117.132.146.255 list=region_BeiJing comment="北京 未知 移动" } on-error={}
 :do { add address=117.132.156.0-117.132.183.255 list=region_BeiJing comment="北京 未知 移动" } on-error={}
-:do { add address=117.132.185.0-117.132.190.255 list=region_BeiJing comment="北京 未知 移动" } on-error={}
+:do { add address=117.132.185.0-117.132.187.255 list=region_BeiJing comment="北京 未知 移动" } on-error={}
+:do { add address=117.132.189.0-117.132.190.255 list=region_BeiJing comment="北京 未知 移动" } on-error={}
 :do { add address=117.133.0.0-117.134.32.255 list=region_BeiJing comment="北京 未知 移动" } on-error={}
 :do { add address=117.136.0.0-117.136.0.255 list=region_BeiJing comment="北京 未知 移动" } on-error={}
 :do { add address=117.136.38.0-117.136.38.255 list=region_BeiJing comment="北京 未知 移动" } on-error={}
@@ -1608,6 +1610,7 @@
 :do { add address=122.200.77.0-122.200.77.255 list=region_BeiJing comment="北京 朝阳区 未知" } on-error={}
 :do { add address=122.200.78.0-122.200.127.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
 :do { add address=122.201.48.0-122.201.63.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
+:do { add address=123.49.195.0-123.49.195.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
 :do { add address=123.56.0.0-123.57.255.255 list=region_BeiJing comment="北京 未知 阿里巴巴" } on-error={}
 :do { add address=123.58.16.0-123.58.23.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
 :do { add address=123.58.96.0-123.58.116.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}

@@ -934,6 +934,7 @@
 :do { add address=116.204.184.0-116.204.185.255 list=region_NeiMengGu comment="内蒙古 兴安盟 铁通" } on-error={}
 :do { add address=116.204.187.0-116.204.187.255 list=region_NeiMengGu comment="内蒙古 兴安盟 铁通" } on-error={}
 :do { add address=117.132.184.0-117.132.184.255 list=region_NeiMengGu comment="内蒙古 呼和浩特 移动" } on-error={}
+:do { add address=117.132.188.0-117.132.188.255 list=region_NeiMengGu comment="内蒙古 呼和浩特 移动" } on-error={}
 :do { add address=117.136.3.0-117.136.3.255 list=region_NeiMengGu comment="内蒙古 呼和浩特 移动" } on-error={}
 :do { add address=117.137.0.0-117.138.255.255 list=region_NeiMengGu comment="内蒙古 未知 移动" } on-error={}
 :do { add address=117.161.0.0-117.161.234.255 list=region_NeiMengGu comment="内蒙古 呼和浩特 移动" } on-error={}

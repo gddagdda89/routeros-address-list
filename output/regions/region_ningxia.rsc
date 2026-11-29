@@ -122,6 +122,7 @@
 :do { add address=42.63.191.0-42.63.191.255 list=region_NingXia comment="宁夏 未知 联通" } on-error={}
 :do { add address=42.63.192.0-42.63.255.255 list=region_NingXia comment="宁夏 吴忠 联通" } on-error={}
 :do { add address=43.192.0.0-43.193.67.255 list=region_NingXia comment="宁夏 未知 未知" } on-error={}
+:do { add address=43.193.80.0-43.193.95.255 list=region_NingXia comment="宁夏 未知 未知" } on-error={}
 :do { add address=43.194.0.0-43.194.16.255 list=region_NingXia comment="宁夏 未知 未知" } on-error={}
 :do { add address=43.251.36.0-43.251.39.255 list=region_NingXia comment="宁夏 宁夏中卫 联通" } on-error={}
 :do { add address=45.253.60.0-45.253.63.255 list=region_NingXia comment="宁夏 银川 未知" } on-error={}
