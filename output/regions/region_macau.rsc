@@ -49,6 +49,7 @@
 :do { add address=154.18.148.0-154.18.151.255 list=region_Macau comment="澳门 未知 未知" } on-error={}
 :do { add address=154.82.138.0-154.82.139.255 list=region_Macau comment="澳门 未知 未知" } on-error={}
 :do { add address=154.85.20.0-154.85.20.255 list=region_Macau comment="澳门 未知 未知" } on-error={}
+:do { add address=157.167.36.0-157.167.36.255 list=region_Macau comment="澳门 未知 未知" } on-error={}
 :do { add address=161.64.0.0-161.64.255.255 list=region_Macau comment="澳门 未知 教育网" } on-error={}
 :do { add address=164.137.176.0-164.137.176.255 list=region_Macau comment="澳门 未知 未知" } on-error={}
 :do { add address=164.137.181.0-164.137.181.255 list=region_Macau comment="澳门 未知 未知" } on-error={}

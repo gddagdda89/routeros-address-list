@@ -258,6 +258,7 @@
 :do { add address=110.216.0.0-110.216.7.255 list=region_GuiZhou comment="贵州 未知 铁通" } on-error={}
 :do { add address=110.216.8.0-110.216.8.255 list=region_GuiZhou comment="贵州 贵阳 铁通" } on-error={}
 :do { add address=110.216.9.0-110.216.255.255 list=region_GuiZhou comment="贵州 未知 铁通" } on-error={}
+:do { add address=111.55.223.0-111.55.223.255 list=region_GuiZhou comment="贵州 黔东南苗族侗族自治州 移动" } on-error={}
 :do { add address=111.85.0.0-111.85.11.255 list=region_GuiZhou comment="贵州 未知 联通" } on-error={}
 :do { add address=111.85.12.0-111.85.12.255 list=region_GuiZhou comment="贵州 黔南布依族苗族自治州 联通" } on-error={}
 :do { add address=111.85.13.0-111.85.60.255 list=region_GuiZhou comment="贵州 未知 联通" } on-error={}

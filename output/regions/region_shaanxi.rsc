@@ -40,6 +40,8 @@
 :do { add address=14.197.211.186 list=region_ShaanXi comment="陕西 西安 鹏博士" } on-error={}
 :do { add address=14.197.244.185 list=region_ShaanXi comment="陕西 西安 鹏博士" } on-error={}
 :do { add address=14.197.254.178 list=region_ShaanXi comment="陕西 西安 鹏博士" } on-error={}
+:do { add address=17.94.0.31 list=region_ShaanXi comment="陕西 西安 未知" } on-error={}
+:do { add address=17.94.244.0-17.94.247.255 list=region_ShaanXi comment="陕西 西安 未知" } on-error={}
 :do { add address=36.40.0.0-36.40.191.255 list=region_ShaanXi comment="陕西 西安 电信" } on-error={}
 :do { add address=36.40.192.0-36.40.207.255 list=region_ShaanXi comment="陕西 咸阳 电信" } on-error={}
 :do { add address=36.40.208.0-36.40.215.255 list=region_ShaanXi comment="陕西 商洛 电信" } on-error={}

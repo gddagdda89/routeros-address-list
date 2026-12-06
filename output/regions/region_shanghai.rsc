@@ -40,6 +40,7 @@
 :do { add address=17.85.6.64-17.85.6.71 list=region_ShangHai comment="上海 未知 未知" } on-error={}
 :do { add address=17.85.164.128-17.85.164.255 list=region_ShangHai comment="上海 未知 未知" } on-error={}
 :do { add address=17.85.192.0-17.85.199.255 list=region_ShangHai comment="上海 未知 未知" } on-error={}
+:do { add address=17.87.141.0-17.87.141.127 list=region_ShangHai comment="上海 未知 未知" } on-error={}
 :do { add address=17.88.73.0-17.88.73.1 list=region_ShangHai comment="上海 未知 未知" } on-error={}
 :do { add address=17.88.75.0-17.88.75.255 list=region_ShangHai comment="上海 未知 未知" } on-error={}
 :do { add address=17.88.104.64-17.88.104.65 list=region_ShangHai comment="上海 闵行区 未知" } on-error={}

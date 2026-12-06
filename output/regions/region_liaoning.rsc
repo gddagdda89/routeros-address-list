@@ -55,7 +55,7 @@
 :do { add address=17.93.8.0-17.93.15.255 list=region_LiaoNing comment="辽宁 沈阳 未知" } on-error={}
 :do { add address=17.93.24.0-17.93.31.255 list=region_LiaoNing comment="辽宁 大连 未知" } on-error={}
 :do { add address=17.94.152.0-17.94.159.255 list=region_LiaoNing comment="辽宁 沈阳 未知" } on-error={}
-:do { add address=17.94.240.0-17.94.247.255 list=region_LiaoNing comment="辽宁 大连 未知" } on-error={}
+:do { add address=17.94.240.0-17.94.243.255 list=region_LiaoNing comment="辽宁 大连 未知" } on-error={}
 :do { add address=36.128.0.0-36.128.12.255 list=region_LiaoNing comment="辽宁 未知 移动" } on-error={}
 :do { add address=36.128.13.0-36.128.13.255 list=region_LiaoNing comment="辽宁 朝阳 移动" } on-error={}
 :do { add address=36.128.14.0-36.128.51.255 list=region_LiaoNing comment="辽宁 未知 移动" } on-error={}

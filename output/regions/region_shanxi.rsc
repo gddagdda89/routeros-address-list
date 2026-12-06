@@ -253,7 +253,8 @@
 :do { add address=111.55.160.0-111.55.168.255 list=region_ShanXi comment="山西 未知 移动" } on-error={}
 :do { add address=111.55.171.0-111.55.203.255 list=region_ShanXi comment="山西 未知 移动" } on-error={}
 :do { add address=111.55.205.0-111.55.209.255 list=region_ShanXi comment="山西 未知 移动" } on-error={}
-:do { add address=111.55.211.0-111.55.255.255 list=region_ShanXi comment="山西 未知 移动" } on-error={}
+:do { add address=111.55.211.0-111.55.222.255 list=region_ShanXi comment="山西 未知 移动" } on-error={}
+:do { add address=111.55.224.0-111.55.255.255 list=region_ShanXi comment="山西 未知 移动" } on-error={}
 :do { add address=111.57.0.0-111.57.37.255 list=region_ShanXi comment="山西 未知 移动" } on-error={}
 :do { add address=111.57.39.0-111.57.100.255 list=region_ShanXi comment="山西 未知 移动" } on-error={}
 :do { add address=111.57.103.0-111.57.255.255 list=region_ShanXi comment="山西 未知 移动" } on-error={}

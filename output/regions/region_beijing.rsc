@@ -113,6 +113,7 @@
 :do { add address=17.81.228.0-17.81.228.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
 :do { add address=17.87.0.0-17.87.13.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
 :do { add address=17.87.16.0-17.87.31.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
+:do { add address=17.87.64.0-17.87.64.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
 :do { add address=17.93.48.0-17.93.55.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
 :do { add address=17.94.0.30 list=region_BeiJing comment="北京 未知 未知" } on-error={}
 :do { add address=17.94.0.62 list=region_BeiJing comment="北京 未知 未知" } on-error={}
@@ -2261,6 +2262,8 @@
 :do { add address=154.18.9.164-154.18.9.175 list=region_BeiJing comment="北京 未知 未知" } on-error={}
 :do { add address=157.119.172.0-157.119.175.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
 :do { add address=157.119.194.0-157.119.195.255 list=region_BeiJing comment="北京 未知 阿里巴巴" } on-error={}
+:do { add address=157.167.233.5-157.167.233.6 list=region_BeiJing comment="北京 未知 未知" } on-error={}
+:do { add address=157.167.233.51 list=region_BeiJing comment="北京 未知 未知" } on-error={}
 :do { add address=159.27.144.0-159.27.159.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
 :do { add address=159.226.0.0-159.226.49.255 list=region_BeiJing comment="北京 未知 教育网" } on-error={}
 :do { add address=159.226.50.0-159.226.50.255 list=region_BeiJing comment="北京 未知 未知" } on-error={}
