@@ -1120,7 +1120,8 @@
 :do { add address=211.98.142.0-211.98.142.255 list=region_HeBei comment="河北 石家庄 铁通" } on-error={}
 :do { add address=211.98.202.0-211.98.202.255 list=region_HeBei comment="河北 邯郸 铁通" } on-error={}
 :do { add address=211.99.64.72 list=region_HeBei comment="河北 廊坊 联通" } on-error={}
-:do { add address=211.102.128.0-211.102.151.255 list=region_HeBei comment="河北 廊坊 联通" } on-error={}
+:do { add address=211.102.128.0-211.102.135.255 list=region_HeBei comment="河北 廊坊 联通" } on-error={}
+:do { add address=211.102.144.0-211.102.151.255 list=region_HeBei comment="河北 廊坊 联通" } on-error={}
 :do { add address=211.138.0.0-211.138.4.255 list=region_HeBei comment="河北 未知 移动" } on-error={}
 :do { add address=211.138.5.0-211.138.5.255 list=region_HeBei comment="河北 保定 移动" } on-error={}
 :do { add address=211.138.6.0-211.138.6.255 list=region_HeBei comment="河北 承德 移动" } on-error={}

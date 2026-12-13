@@ -43,7 +43,7 @@
 :do { add address=1.207.192.0-1.207.255.255 list=region_GuiZhou comment="贵州 铜仁 电信" } on-error={}
 :do { add address=36.111.160.0-36.111.191.255 list=region_GuiZhou comment="贵州 贵阳贵安新区 电信" } on-error={}
 :do { add address=36.134.90.0-36.134.90.255 list=region_GuiZhou comment="贵州 贵阳 移动" } on-error={}
-:do { add address=36.180.29.0-36.180.31.255 list=region_GuiZhou comment="贵州 六盘水 移动" } on-error={}
+:do { add address=36.180.28.0-36.180.31.255 list=region_GuiZhou comment="贵州 六盘水 移动" } on-error={}
 :do { add address=36.193.98.0-36.193.102.255 list=region_GuiZhou comment="贵州 未知 铁通" } on-error={}
 :do { add address=39.135.8.0-39.135.8.159 list=region_GuiZhou comment="贵州 贵阳 移动" } on-error={}
 :do { add address=39.135.8.160-39.135.8.255 list=region_GuiZhou comment="贵州 未知 移动" } on-error={}
@@ -250,7 +250,7 @@
 :do { add address=106.108.0.0-106.108.67.255 list=region_GuiZhou comment="贵州 贵阳 电信" } on-error={}
 :do { add address=106.108.69.0-106.108.69.255 list=region_GuiZhou comment="贵州 未知 电信" } on-error={}
 :do { add address=106.108.80.0-106.108.85.255 list=region_GuiZhou comment="贵州 贵阳 电信" } on-error={}
-:do { add address=106.108.113.0-106.108.115.255 list=region_GuiZhou comment="贵州 铜仁 电信" } on-error={}
+:do { add address=106.108.112.0-106.108.115.255 list=region_GuiZhou comment="贵州 铜仁 电信" } on-error={}
 :do { add address=106.109.0.0-106.109.17.255 list=region_GuiZhou comment="贵州 未知 电信" } on-error={}
 :do { add address=106.109.18.0-106.109.18.255 list=region_GuiZhou comment="贵州 贵阳 电信" } on-error={}
 :do { add address=106.109.50.0-106.109.50.255 list=region_GuiZhou comment="贵州 铜仁 电信" } on-error={}

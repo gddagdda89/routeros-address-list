@@ -1265,7 +1265,7 @@
 :do { add address=106.75.128.0-106.75.191.255 list=region_GuangDong comment="广东 广州 未知" } on-error={}
 :do { add address=106.108.68.0-106.108.68.255 list=region_GuangDong comment="广东 广州 电信" } on-error={}
 :do { add address=106.108.70.0-106.108.79.255 list=region_GuangDong comment="广东 未知 电信" } on-error={}
-:do { add address=106.108.86.0-106.108.112.255 list=region_GuangDong comment="广东 未知 电信" } on-error={}
+:do { add address=106.108.86.0-106.108.111.255 list=region_GuangDong comment="广东 未知 电信" } on-error={}
 :do { add address=106.108.116.0-106.108.255.255 list=region_GuangDong comment="广东 未知 电信" } on-error={}
 :do { add address=106.109.19.0-106.109.49.255 list=region_GuangDong comment="广东 深圳 电信" } on-error={}
 :do { add address=106.109.67.0-106.109.255.255 list=region_GuangDong comment="广东 深圳 电信" } on-error={}
