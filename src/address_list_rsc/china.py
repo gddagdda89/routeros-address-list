@@ -9,11 +9,10 @@ Retrieve the complete China IP address block list from https://ispip.clang.cn an
 import os
 import io
 import sys
-import requests
 from typing import Dict
 from src.common.config import get_setting, resolve_path
 from src.common.logging import setup_logger
-from src.common.http import create_session, safe_write_file, DataValidationError
+from src.common.http import create_session, safe_write_file, DataValidationError, fetch_cidrs
 
 # 初始化日志器 / Initialize logger
 logger = setup_logger("china_cidr")
@@ -39,14 +38,7 @@ def generate_china_rsc(output_path: str) -> None:
 
     for isp, url in RULE_DICT.items():
         logger.info(f"正在获取 {isp} 数据，来自: {url}")
-        try:
-            res = session.get(url, timeout=15)
-            res.raise_for_status()
-        except requests.exceptions.RequestException as req_err:
-            logger.error(f"获取 {isp} 数据失败: {req_err}")
-            raise DataValidationError(f"网络请求失败，无法获取 {isp}: {req_err}") from req_err
-
-        lines = [line.strip() for line in res.text.split("\n") if len(line.strip()) > 5]
+        lines = fetch_cidrs(session, url, 4)
         count = len(lines)
         if count < MIN_CHINA_COUNT:
             raise DataValidationError(

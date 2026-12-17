@@ -6,10 +6,11 @@ QQwry IP Database Parsing & Management Module
 Provides automated download, cache validation, binary stream parsing, and location string decoding for QQwry IP database.
 """
 
+from hashlib import sha256
 import os
 from typing import Tuple
 from src.common.logging import setup_logger
-from src.common.http import create_session, DataValidationError
+from src.common.http import create_session, DataValidationError, verify_full_response, verify_body_size, record_source
 
 # 初始化日志器 / Initialize logger
 logger = setup_logger("qqwry")
@@ -88,19 +89,29 @@ def ensure_qqwry_file(qqwry_path: str, download_url: str = DEFAULT_QQWRY_DOWNLOA
 
     logger.info(f"本地 IP 数据库不存在，开始从上游下载: {download_url}")
     session = create_session()
+    tmp_path = f"{qqwry_path}.tmp"
     try:
-        response = session.get(download_url, stream=True, timeout=60)
-        response.raise_for_status()
-
         os.makedirs(os.path.dirname(os.path.abspath(qqwry_path)), exist_ok=True)
-        tmp_path = f"{qqwry_path}.tmp"
-        with open(tmp_path, "wb") as f:
-            for chunk in response.iter_content(chunk_size=65536):
-                if chunk:
-                    f.write(chunk)
+        digest = sha256()
+        size = 0
+        with session.get(download_url, stream=True, timeout=60) as response:
+            verify_full_response(response)
+            with open(tmp_path, "wb") as file:
+                for chunk in response.iter_content(chunk_size=65536):
+                    if chunk:
+                        file.write(chunk)
+                        digest.update(chunk)
+                        size += len(chunk)
+            verify_body_size(response, size)
+            if size <= 1024 * 1024:
+                raise DataValidationError("Downloaded QQwry file is unexpectedly small")
+            record_source(download_url, digest.hexdigest(), size, response)
         os.replace(tmp_path, qqwry_path)
-        logger.info(f"成功下载纯真 IP 数据库至: {qqwry_path} ({os.path.getsize(qqwry_path) / 1024 / 1024:.1f} MB)")
+        logger.info(f"成功下载纯真 IP 数据库至: {qqwry_path} ({size / 1024 / 1024:.1f} MB)")
         return qqwry_path
     except Exception as e:
         logger.error(f"下载纯真 IP 数据库失败: {e}")
-        raise DataValidationError(f"无法获取 qqwry.dat 数据库文件: {e}") from e
+        raise DataValidationError("无法获取完整的 qqwry.dat 数据库文件") from e
+    finally:
+        if os.path.exists(tmp_path):
+            os.remove(tmp_path)

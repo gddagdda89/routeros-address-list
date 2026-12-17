@@ -30,28 +30,67 @@ jobs:
         run: |
           pytest
 
-      - name: Download QQwry IP Database
+      - name: Prepare isolated build
+        id: baseline
+        shell: bash
         run: |
-          curl -sL https://github.com/metowolf/qqwry.dat/releases/latest/download/qqwry.dat -o /tmp/qqwry.dat
+          mkdir -p "$RUNNER_TEMP/routeros-build"
+          git rev-parse HEAD > "$RUNNER_TEMP/routeros-build/base-sha"
+          mv output "$RUNNER_TEMP/routeros-build/previous-output"
 
       - name: Generate Address List RSC Files
+        id: generate
+        shell: bash
         run: |
+          export ROUTEROS_QQWRY_PATH="$RUNNER_TEMP/routeros-build/qqwry.dat"
+          export ROUTEROS_SOURCE_MANIFEST="$RUNNER_TEMP/routeros-build/sources.jsonl"
           python -m src.address_list_rsc.build_all
 
-      - name: Clean up temporary files
-        if: always()
+      - name: Validate Fresh Address Lists
+        id: validate
+        shell: bash
         run: |
-          rm -f /tmp/qqwry.dat
+          python -m src.address_list_rsc.release_guard validate \
+            --baseline "$RUNNER_TEMP/routeros-build/previous-output" \
+            --candidate output --report "$RUNNER_TEMP/routeros-build/report.json"
 
       - name: Commit and Push Changes
+        id: publish
+        if: ${{ success() && github.ref == 'refs/heads/main' }}
+        shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add output/*.rsc output/regions/*.rsc
+          git add -- output/*.rsc output/regions/*.rsc
           if git diff --staged --quiet; then
             echo "地址列表产物无任何变动，跳过提交。"
+            echo "result=unchanged" >> "$GITHUB_OUTPUT"
           else
             git commit -m "chore(auto): 定期自动更新 RouterOS 地址列表产物 [skip ci]"
-            git pull --rebase origin main
-            git push
+            # Refuse non-fast-forward updates: rebase would invalidate the comparison.
+            git push origin HEAD:refs/heads/main
+            echo "result=pushed" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Write Build Summary
+        if: ${{ always() }}
+        shell: bash
+        env:
+          BUILD_OUTCOME: ${{ steps.generate.outcome }}
+          VALIDATION_OUTCOME: ${{ steps.validate.outcome }}
+          PUBLISH_OUTCOME: ${{ steps.publish.outputs.result || steps.publish.outcome }}
+        run: |
+          base_sha="${GITHUB_SHA:-}"
+          if [[ -f "$RUNNER_TEMP/routeros-build/base-sha" ]]; then
+            base_sha="$(cat "$RUNNER_TEMP/routeros-build/base-sha")"
+          fi
+          if ! python -m src.address_list_rsc.release_guard summary \
+              --report "$RUNNER_TEMP/routeros-build/report.json" \
+              --sources "$RUNNER_TEMP/routeros-build/sources.jsonl" \
+              --base-sha "$base_sha" --build "${BUILD_OUTCOME:-skipped}" \
+              --validation "${VALIDATION_OUTCOME:-skipped}" \
+              --publish "${PUBLISH_OUTCOME:-skipped}" >> "$GITHUB_STEP_SUMMARY"; then
+            printf '## RouterOS 地址列表构建\n生成：%s，校验：%s，发布：%s。详细摘要不可用，请查运行日志。\n' \
+              "${BUILD_OUTCOME:-skipped}" "${VALIDATION_OUTCOME:-skipped}" \
+              "${PUBLISH_OUTCOME:-skipped}" >> "$GITHUB_STEP_SUMMARY"
           fi
