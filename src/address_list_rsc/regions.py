@@ -164,7 +164,9 @@ def generate_all_regions(output_dir: str, qqwry_path: Optional[str] = None) -> N
         qqwry_path: 纯真 IP 数据库路径（可选）
     """
     if not qqwry_path:
-        configured_path = get_setting("qqwry", "qqwry_path", "/tmp/qqwry.dat")
+        configured_path = os.environ.get("ROUTEROS_QQWRY_PATH") or get_setting(
+            "qqwry", "qqwry_path", "/tmp/qqwry.dat"
+        )
         qqwry_path = resolve_path(configured_path)
 
     download_url = get_setting("qqwry", "download_url", DEFAULT_QQWRY_DOWNLOAD_URL)

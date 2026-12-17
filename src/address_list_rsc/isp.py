@@ -14,7 +14,7 @@ import io
 from typing import Dict, List, Set
 from src.common.config import get_setting, resolve_path, get_lan_internal
 from src.common.logging import setup_logger
-from src.common.http import create_session, safe_write_file, DataValidationError
+from src.common.http import create_session, safe_write_file, DataValidationError, fetch_cidrs
 
 # 初始化日志器 / Initialize logger
 logger = setup_logger("isp_ipv4")
@@ -55,16 +55,8 @@ def fetch_isp_data(rule_map: Dict[str, str], session: requests.Session) -> Dict[
     isp_data: Dict[str, List[str]] = {}
     for isp, url in rule_map.items():
         logger.info(f"正在获取 {isp}，数据来源: {url}")
-        try:
-            res = session.get(url, timeout=15)
-            res.raise_for_status()
-            # 过滤空行并过滤格式 / Filter out empty lines
-            addresses = [addr.strip() for addr in res.text.strip().split("\n") if addr.strip()]
-            isp_data[isp] = addresses
-        except requests.exceptions.RequestException as e:
-            logger.error(f"获取 {url} 数据时出错: {e}")
-            isp_data[isp] = []
-            
+        isp_data[isp] = fetch_cidrs(session, url, 4)
+
     return isp_data
 
 def generate_rsc_content(isp_data: Dict[str, List[str]]) -> str:
@@ -146,9 +138,8 @@ def main() -> bool:
 
     # 步骤2: 获取数据并生成新内容（带自动重试） / Step 2: Fetch data with retry
     session = create_session()
-    isp_data = fetch_isp_data(RULE_DICT, session)
-
     try:
+        isp_data = fetch_isp_data(RULE_DICT, session)
         new_content = generate_rsc_content(isp_data)
     except DataValidationError as val_err:
         logger.critical(f"数据校验失败，中止生成并保留旧配置: {val_err}")

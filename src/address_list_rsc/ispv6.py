@@ -14,7 +14,7 @@ import io
 from typing import Dict, List
 from src.common.config import get_setting, resolve_path
 from src.common.logging import setup_logger
-from src.common.http import create_session, safe_write_file, DataValidationError
+from src.common.http import create_session, safe_write_file, DataValidationError, fetch_cidrs
 
 # 初始化日志器 / Initialize logger
 logger = setup_logger("isp_ipv6")
@@ -48,17 +48,7 @@ def generate_ipv6_content(rule_map: Dict[str, str], session: requests.Session) -
 
     for isp, url in rule_map.items():
         logger.info(f"正在获取 {isp}，数据来源: {url}")
-        try:
-            res = session.get(url, timeout=15)
-            res.raise_for_status()
-        except requests.exceptions.RequestException as e:
-            logger.error(f"获取 {url} 数据时出错: {e}")
-            if isp in CORE_V6_ISPS:
-                raise DataValidationError(f"核心 IPv6 规则 {isp} 请求失败: {e}") from e
-            continue
-
-        # 处理并写入 IP 地址，过滤空行 / Process and write IP addresses, filtering out empty lines
-        addresses = [addr.strip() for addr in res.text.strip().split("\n") if addr.strip()]
+        addresses = fetch_cidrs(session, url, 6)
         if isp in CORE_V6_ISPS and len(addresses) < MIN_ISPV6_COUNT:
             raise DataValidationError(
                 f"核心 IPv6 规则 {isp} 条目数仅为 {len(addresses)}，低于安全门限 ({MIN_ISPV6_COUNT})！"
