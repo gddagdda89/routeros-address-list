@@ -1312,10 +1312,7 @@
 :do { add address=219.72.226.0-219.72.226.255 list=region_HuNan comment="湖南 益阳 未知" } on-error={}
 :do { add address=219.72.227.0-219.72.227.66 list=region_HuNan comment="湖南 长沙 未知" } on-error={}
 :do { add address=219.72.227.67 list=region_HuNan comment="湖南 湘西土家族苗族自治州 未知" } on-error={}
-:do { add address=219.72.227.68-219.72.227.255 list=region_HuNan comment="湖南 长沙 未知" } on-error={}
-:do { add address=219.72.228.0-219.72.228.1 list=region_HuNan comment="湖南 长沙 铁通" } on-error={}
-:do { add address=219.72.228.2 list=region_HuNan comment="湖南 长沙 未知" } on-error={}
-:do { add address=219.72.228.3-219.72.228.255 list=region_HuNan comment="湖南 长沙 铁通" } on-error={}
+:do { add address=219.72.227.68-219.72.228.255 list=region_HuNan comment="湖南 长沙 未知" } on-error={}
 :do { add address=219.72.229.0-219.72.229.255 list=region_HuNan comment="湖南 衡阳 铁通" } on-error={}
 :do { add address=219.72.230.0-219.72.234.255 list=region_HuNan comment="湖南 未知 未知" } on-error={}
 :do { add address=219.72.235.0-219.72.235.255 list=region_HuNan comment="湖南 永州 电信" } on-error={}
@@ -1395,7 +1392,7 @@
 :do { add address=220.248.183.0-220.248.187.255 list=region_HuNan comment="湖南 常德 联通" } on-error={}
 :do { add address=220.248.188.0-220.248.188.255 list=region_HuNan comment="湖南 怀化 联通" } on-error={}
 :do { add address=220.248.189.0-220.248.191.255 list=region_HuNan comment="湖南 长沙 联通" } on-error={}
-:do { add address=222.21.224.0-222.21.224.255 list=region_HuNan comment="湖南 邵阳 铁通" } on-error={}
+:do { add address=222.21.224.0-222.21.224.255 list=region_HuNan comment="湖南 邵阳 教育网" } on-error={}
 :do { add address=222.22.224.0-222.22.255.255 list=region_HuNan comment="湖南 长沙 教育网" } on-error={}
 :do { add address=222.39.127.0-222.39.127.255 list=region_HuNan comment="湖南 未知 铁通" } on-error={}
 :do { add address=222.51.0.0-222.51.28.255 list=region_HuNan comment="湖南 长沙 铁通" } on-error={}

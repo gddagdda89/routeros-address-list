@@ -724,11 +724,7 @@
 :do { add address=211.142.83.54-211.142.83.255 list=region_ShanXi comment="山西 吕梁 移动" } on-error={}
 :do { add address=211.142.84.0-211.142.89.255 list=region_ShanXi comment="山西 临汾 移动" } on-error={}
 :do { add address=211.142.90.0-211.142.95.255 list=region_ShanXi comment="山西 运城 移动" } on-error={}
-:do { add address=211.146.116.0-211.146.116.101 list=region_ShanXi comment="山西 太原 广电" } on-error={}
-:do { add address=211.146.116.102 list=region_ShanXi comment="山西 太原 教育网" } on-error={}
-:do { add address=211.146.116.103-211.146.116.123 list=region_ShanXi comment="山西 太原 广电" } on-error={}
-:do { add address=211.146.116.124 list=region_ShanXi comment="山西 太原 教育网" } on-error={}
-:do { add address=211.146.116.125-211.146.117.255 list=region_ShanXi comment="山西 太原 广电" } on-error={}
+:do { add address=211.146.116.0-211.146.117.255 list=region_ShanXi comment="山西 太原 广电" } on-error={}
 :do { add address=211.146.118.0-211.146.118.255 list=region_ShanXi comment="山西 晋城 广电" } on-error={}
 :do { add address=211.146.119.0-211.146.119.63 list=region_ShanXi comment="山西 阳泉 广电" } on-error={}
 :do { add address=211.146.119.64-211.146.119.100 list=region_ShanXi comment="山西 吕梁 广电" } on-error={}

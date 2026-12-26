@@ -290,6 +290,7 @@
 :do { add address=23.148.76.0-23.148.76.255 list=region_HongKong comment="香港 九龙半岛 未知" } on-error={}
 :do { add address=23.148.108.0-23.148.108.255 list=region_HongKong comment="香港 九龙半岛 未知" } on-error={}
 :do { add address=23.149.120.0-23.149.120.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=23.150.8.0-23.150.8.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
 :do { add address=23.150.32.0-23.150.32.255 list=region_HongKong comment="香港 九龙半岛 未知" } on-error={}
 :do { add address=23.150.212.0-23.150.212.255 list=region_HongKong comment="香港 九龙半岛 未知" } on-error={}
 :do { add address=23.150.220.0-23.150.220.255 list=region_HongKong comment="香港 九龙半岛 未知" } on-error={}
@@ -454,7 +455,6 @@
 :do { add address=38.76.140.0-38.76.141.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=38.76.160.0-38.76.191.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
 :do { add address=38.80.9.0-38.80.9.255 list=region_HongKong comment="香港 九龙半岛 未知" } on-error={}
-:do { add address=38.86.248.0-38.86.255.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=38.88.244.244-38.88.244.245 list=region_HongKong comment="香港 九龙半岛 未知" } on-error={}
 :do { add address=38.92.8.0-38.92.9.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=38.95.74.0-38.95.75.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -730,8 +730,12 @@
 :do { add address=43.255.188.0-43.255.189.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=43.255.191.0-43.255.191.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=44.32.154.0-44.32.154.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
-:do { add address=44.32.191.0-44.32.191.4 list=region_HongKong comment="香港 未知 未知" } on-error={}
-:do { add address=44.32.191.7-44.32.191.127 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=44.32.191.0-44.32.191.2 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=44.32.191.4 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=44.32.191.11 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=44.32.191.13-44.32.191.63 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=44.32.191.80-44.32.191.122 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=44.32.191.124-44.32.191.127 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=44.32.191.144-44.32.191.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=45.8.6.0-45.8.7.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=45.8.32.0-45.8.32.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -1595,6 +1599,7 @@
 :do { add address=79.143.61.0-79.143.61.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=79.172.242.0-79.172.242.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=79.176.19.0-79.176.19.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=79.182.38.0-79.182.38.255 list=region_HongKong comment="香港 香港岛 未知" } on-error={}
 :do { add address=79.182.191.0-79.182.191.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
 :do { add address=80.77.0.0-80.77.1.97 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=80.77.1.99-80.77.15.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -1704,7 +1709,6 @@
 :do { add address=92.113.116.0-92.113.117.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=92.113.192.0-92.113.192.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=92.118.62.0-92.118.62.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
-:do { add address=92.118.189.0-92.118.189.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=92.223.76.0-92.223.76.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=93.90.74.0-93.90.75.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=93.95.112.0-93.95.112.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -2209,6 +2213,7 @@
 :do { add address=103.88.178.0-103.88.178.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=103.93.46.0-103.93.46.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=103.93.72.0-103.93.75.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=103.94.76.0-103.94.77.255 list=region_HongKong comment="香港 香港岛 未知" } on-error={}
 :do { add address=103.94.103.0-103.94.103.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=103.94.180.0-103.94.183.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=103.94.233.0-103.94.233.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -2331,6 +2336,7 @@
 :do { add address=103.129.252.0-103.129.255.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=103.131.130.0-103.131.130.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=103.131.204.0-103.131.207.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=103.134.75.0-103.134.75.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
 :do { add address=103.134.144.0-103.134.147.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=103.135.32.0-103.135.35.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=103.135.59.0-103.135.59.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -3392,6 +3398,7 @@
 :do { add address=143.92.57.0-143.92.58.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=143.137.168.0-143.137.169.255 list=region_HongKong comment="香港 香港岛 未知" } on-error={}
 :do { add address=143.246.50.0-143.246.50.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
+:do { add address=143.246.51.0-143.246.51.255 list=region_HongKong comment="香港 香港岛 未知" } on-error={}
 :do { add address=143.246.54.0-143.246.54.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=144.2.3.0-144.2.3.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=144.48.4.0-144.48.5.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -3420,6 +3427,7 @@
 :do { add address=144.214.0.0-144.214.255.255 list=region_HongKong comment="香港 未知 教育网" } on-error={}
 :do { add address=144.223.96.0-144.223.127.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
 :do { add address=144.224.32.0-144.224.95.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
+:do { add address=144.225.76.0-144.225.77.255 list=region_HongKong comment="香港 香港岛 未知" } on-error={}
 :do { add address=144.230.0.0-144.230.31.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
 :do { add address=144.230.96.0-144.230.127.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
 :do { add address=144.250.40.0-144.250.41.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -3589,7 +3597,6 @@
 :do { add address=153.92.43.0-153.92.43.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=153.92.45.0-153.92.46.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=154.3.32.0-154.3.39.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
-:do { add address=154.6.9.0-154.6.9.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=154.6.147.0-154.6.147.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=154.6.166.0-154.6.166.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=154.8.18.0-154.8.18.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -3630,6 +3637,7 @@
 :do { add address=154.18.6.6-154.18.6.9 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=154.18.6.12-154.18.6.39 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=154.18.6.46-154.18.6.49 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=154.18.6.50-154.18.6.51 list=region_HongKong comment="香港 新界 未知" } on-error={}
 :do { add address=154.18.6.58-154.18.6.61 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=154.18.6.64-154.18.6.95 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=154.18.6.102-154.18.6.111 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -3916,6 +3924,7 @@
 :do { add address=154.216.132.0-154.216.137.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=154.218.0.0-154.218.0.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=154.218.6.0-154.218.127.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=154.219.88.0-154.219.88.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=154.219.96.0-154.219.221.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=154.220.0.0-154.221.191.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=154.222.16.0-154.222.31.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -3930,12 +3939,16 @@
 :do { add address=154.223.90.0-154.223.90.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=154.223.128.0-154.223.141.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=154.223.161.0-154.223.191.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=155.94.136.0-155.94.136.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=155.117.7.0-155.117.7.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
 :do { add address=155.117.77.0-155.117.77.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
 :do { add address=155.117.82.0-155.117.82.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
 :do { add address=155.117.84.0-155.117.85.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=155.117.96.0-155.117.96.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
 :do { add address=155.117.224.0-155.117.224.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
-:do { add address=155.117.228.0-155.117.231.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=155.117.228.0-155.117.228.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=155.117.229.0-155.117.229.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
+:do { add address=155.117.230.0-155.117.231.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=155.133.244.0-155.133.244.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=155.133.253.0-155.133.253.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=155.137.153.0-155.137.155.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -4276,7 +4289,7 @@
 :do { add address=165.225.234.0-165.225.235.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=166.0.111.0-166.0.111.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=166.0.143.0-166.0.143.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
-:do { add address=166.0.206.0-166.0.207.255 list=region_HongKong comment="香港 九龙半岛 未知" } on-error={}
+:do { add address=166.0.206.0-166.0.206.255 list=region_HongKong comment="香港 九龙半岛 未知" } on-error={}
 :do { add address=166.88.244.0-166.88.244.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=167.104.96.0-167.104.99.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=167.148.12.0-167.148.12.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -4296,6 +4309,7 @@
 :do { add address=168.106.0.0-168.106.255.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=168.206.214.0-168.206.215.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=168.206.253.0-168.206.253.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=169.40.60.0-169.40.63.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=169.40.168.0-169.40.172.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=169.129.188.0-169.129.191.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=170.10.209.0-170.10.209.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -4420,7 +4434,8 @@
 :do { add address=178.93.241.0-178.93.241.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=178.94.17.0-178.94.17.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=178.94.169.0-178.94.169.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
-:do { add address=178.94.190.0-178.94.190.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=178.94.189.0-178.94.190.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=178.94.220.0-178.94.220.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=178.95.89.0-178.95.91.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=178.95.188.0-178.95.189.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
 :do { add address=178.95.198.0-178.95.198.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -4499,8 +4514,7 @@
 :do { add address=182.239.48.0-182.239.63.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=182.239.64.0-182.239.127.255 list=region_HongKong comment="香港 未知 移动" } on-error={}
 :do { add address=182.255.24.0-182.255.27.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
-:do { add address=182.255.32.0-182.255.33.255 list=region_HongKong comment="香港 九龙半岛 未知" } on-error={}
-:do { add address=182.255.35.0-182.255.35.255 list=region_HongKong comment="香港 九龙半岛 未知" } on-error={}
+:do { add address=182.255.32.0-182.255.35.255 list=region_HongKong comment="香港 九龙半岛 未知" } on-error={}
 :do { add address=182.255.44.0-182.255.47.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=182.255.60.0-182.255.63.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=183.78.176.0-183.78.179.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -4584,13 +4598,17 @@
 :do { add address=185.169.151.0-185.169.151.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=185.175.76.0-185.175.79.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=185.177.131.0-185.177.131.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=185.178.73.0-185.178.73.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=185.180.195.0-185.180.195.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=185.181.113.0-185.181.113.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=185.184.220.0-185.184.220.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=185.187.158.0-185.187.158.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=185.190.239.0-185.190.239.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=185.191.127.0-185.191.127.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=185.192.186.64-185.192.186.127 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=185.195.61.0-185.195.61.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=185.199.14.0-185.199.14.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=185.199.70.0-185.199.70.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=185.202.222.0-185.202.222.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=185.203.36.0-185.203.36.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=185.203.38.0-185.203.38.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -4757,6 +4775,7 @@
 :do { add address=193.111.32.0-193.111.32.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=193.134.211.0-193.134.211.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=193.142.22.0-193.142.22.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=193.177.220.0-193.177.220.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=193.177.222.16-193.177.222.31 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=193.178.56.0-193.178.57.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=193.200.134.0-193.200.134.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -5484,8 +5503,12 @@
 :do { add address=205.241.240.0-205.241.255.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
 :do { add address=205.252.239.0-205.252.239.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=206.40.192.0-206.40.207.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
+:do { add address=206.44.196.0-206.44.196.255 list=region_HongKong comment="香港 香港岛 未知" } on-error={}
 :do { add address=206.44.197.0-206.44.197.255 list=region_HongKong comment="香港 九龙半岛 未知" } on-error={}
 :do { add address=206.44.198.0-206.44.198.255 list=region_HongKong comment="香港 香港岛 未知" } on-error={}
+:do { add address=206.44.199.0-206.44.199.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=206.44.200.0-206.44.203.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
+:do { add address=206.44.206.0-206.44.207.255 list=region_HongKong comment="香港 香港岛 未知" } on-error={}
 :do { add address=206.44.208.0-206.44.208.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=206.52.0.0-206.52.0.95 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=206.52.0.128-206.52.5.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -5558,6 +5581,7 @@
 :do { add address=207.68.174.208-207.68.174.223 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=207.88.13.109 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=207.88.13.231 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=207.91.112.0-207.91.119.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=207.138.42.62 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=207.145.9.0-207.145.9.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=207.145.48.0-207.145.48.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -5731,6 +5755,7 @@
 :do { add address=212.135.159.0-212.135.159.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=212.180.114.0-212.180.114.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=212.180.118.0-212.180.118.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
+:do { add address=212.184.253.200-212.184.253.203 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=212.189.54.0-212.189.54.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=213.155.132.214 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=213.155.134.195 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -5764,7 +5789,9 @@
 :do { add address=216.218.221.0-216.218.221.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=216.225.160.0-216.225.160.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=216.231.51.0-216.231.51.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
-:do { add address=216.236.32.0-216.236.63.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
+:do { add address=216.236.32.0-216.236.45.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
+:do { add address=216.236.48.0-216.236.55.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
+:do { add address=216.236.58.0-216.236.63.255 list=region_HongKong comment="香港 新界 未知" } on-error={}
 :do { add address=216.244.6.0-216.244.6.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=216.244.24.0-216.244.35.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=216.250.96.0-216.250.97.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
@@ -5804,6 +5831,7 @@
 :do { add address=219.158.40.234 list=region_HongKong comment="香港 未知 联通" } on-error={}
 :do { add address=219.158.102.214 list=region_HongKong comment="香港 未知 联通" } on-error={}
 :do { add address=219.234.8.0 list=region_HongKong comment="香港 未知 电信" } on-error={}
+:do { add address=220.42.64.0-220.42.64.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=220.158.132.0-220.158.133.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=220.158.208.0-220.158.211.255 list=region_HongKong comment="香港 未知 未知" } on-error={}
 :do { add address=220.158.240.0-220.158.240.255 list=region_HongKong comment="香港 未知 未知" } on-error={}

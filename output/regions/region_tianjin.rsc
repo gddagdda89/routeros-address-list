@@ -560,7 +560,7 @@
 :do { add address=103.38.0.0-103.38.3.255 list=region_TianJin comment="天津 未知 鹏博士" } on-error={}
 :do { add address=103.38.116.0-103.38.119.255 list=region_TianJin comment="天津 未知 未知" } on-error={}
 :do { add address=103.80.72.0-103.80.75.255 list=region_TianJin comment="天津 未知 电信" } on-error={}
-:do { add address=103.116.138.0-103.116.139.255 list=region_TianJin comment="天津 未知 电信" } on-error={}
+:do { add address=103.116.138.0-103.116.139.255 list=region_TianJin comment="天津 未知 联通" } on-error={}
 :do { add address=103.205.192.0-103.205.195.255 list=region_TianJin comment="天津 未知 联通" } on-error={}
 :do { add address=103.207.228.0-103.207.231.255 list=region_TianJin comment="天津 未知 联通" } on-error={}
 :do { add address=103.211.96.0-103.211.99.255 list=region_TianJin comment="天津 未知 电信" } on-error={}
@@ -973,11 +973,7 @@
 :do { add address=202.99.84.182-202.99.84.255 list=region_TianJin comment="天津 未知 联通" } on-error={}
 :do { add address=202.99.85.0-202.99.85.255 list=region_TianJin comment="天津 河西区 联通" } on-error={}
 :do { add address=202.99.86.0-202.99.86.255 list=region_TianJin comment="天津 河北区 联通" } on-error={}
-:do { add address=202.99.87.0-202.99.103.255 list=region_TianJin comment="天津 未知 联通" } on-error={}
-:do { add address=202.99.104.0-202.99.104.67 list=region_TianJin comment="天津 未知 电信" } on-error={}
-:do { add address=202.99.104.68 list=region_TianJin comment="天津 未知 联通" } on-error={}
-:do { add address=202.99.104.69-202.99.104.255 list=region_TianJin comment="天津 未知 电信" } on-error={}
-:do { add address=202.99.105.0-202.99.107.13 list=region_TianJin comment="天津 未知 联通" } on-error={}
+:do { add address=202.99.87.0-202.99.107.13 list=region_TianJin comment="天津 未知 联通" } on-error={}
 :do { add address=202.99.107.14 list=region_TianJin comment="天津 西青区 联通" } on-error={}
 :do { add address=202.99.107.15-202.99.125.6 list=region_TianJin comment="天津 未知 联通" } on-error={}
 :do { add address=202.99.125.7 list=region_TianJin comment="天津 东丽区 联通" } on-error={}
@@ -1108,7 +1104,7 @@
 :do { add address=211.148.168.103-211.148.168.162 list=region_TianJin comment="天津 未知 广电" } on-error={}
 :do { add address=211.148.168.163 list=region_TianJin comment="天津 南开区 广电" } on-error={}
 :do { add address=211.148.168.164-211.148.168.193 list=region_TianJin comment="天津 未知 广电" } on-error={}
-:do { add address=211.148.168.194 list=region_TianJin comment="天津 南开区 教育网" } on-error={}
+:do { add address=211.148.168.194 list=region_TianJin comment="天津 南开区 广电" } on-error={}
 :do { add address=211.148.168.195-211.148.168.201 list=region_TianJin comment="天津 未知 广电" } on-error={}
 :do { add address=211.148.168.202 list=region_TianJin comment="天津 南开区 广电" } on-error={}
 :do { add address=211.148.168.203-211.148.169.21 list=region_TianJin comment="天津 未知 广电" } on-error={}
@@ -1123,9 +1119,7 @@
 :do { add address=211.148.169.106 list=region_TianJin comment="天津 南开区 广电" } on-error={}
 :do { add address=211.148.169.107-211.148.173.45 list=region_TianJin comment="天津 未知 广电" } on-error={}
 :do { add address=211.148.173.46 list=region_TianJin comment="天津 红桥区 广电" } on-error={}
-:do { add address=211.148.173.47-211.148.173.49 list=region_TianJin comment="天津 未知 广电" } on-error={}
-:do { add address=211.148.173.50 list=region_TianJin comment="天津 未知 教育网" } on-error={}
-:do { add address=211.148.173.51-211.148.173.57 list=region_TianJin comment="天津 未知 广电" } on-error={}
+:do { add address=211.148.173.47-211.148.173.57 list=region_TianJin comment="天津 未知 广电" } on-error={}
 :do { add address=211.148.173.58 list=region_TianJin comment="天津 红桥区 广电" } on-error={}
 :do { add address=211.148.173.59-211.148.183.13 list=region_TianJin comment="天津 未知 广电" } on-error={}
 :do { add address=211.148.183.14 list=region_TianJin comment="天津 河东区 广电" } on-error={}
@@ -1545,9 +1539,7 @@
 :do { add address=220.194.103.0-220.194.127.255 list=region_TianJin comment="天津 未知 联通" } on-error={}
 :do { add address=220.205.78.0-220.205.81.255 list=region_TianJin comment="天津 未知 联通" } on-error={}
 :do { add address=220.206.212.0-220.206.212.255 list=region_TianJin comment="天津 未知 联通" } on-error={}
-:do { add address=221.129.0.0-221.129.30.71 list=region_TianJin comment="天津 未知 广电" } on-error={}
-:do { add address=221.129.30.72 list=region_TianJin comment="天津 未知 教育网" } on-error={}
-:do { add address=221.129.30.73-221.129.255.255 list=region_TianJin comment="天津 未知 广电" } on-error={}
+:do { add address=221.129.0.0-221.129.255.255 list=region_TianJin comment="天津 未知 广电" } on-error={}
 :do { add address=221.196.0.0-221.196.0.255 list=region_TianJin comment="天津 河北区 联通" } on-error={}
 :do { add address=221.196.1.0-221.196.1.255 list=region_TianJin comment="天津 南开区 联通" } on-error={}
 :do { add address=221.196.2.0-221.196.2.255 list=region_TianJin comment="天津 河西区 联通" } on-error={}

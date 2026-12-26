@@ -433,9 +433,7 @@
 :do { add address=58.240.240.0-58.240.243.255 list=region_JiangSu comment="江苏 盐城 联通" } on-error={}
 :do { add address=58.240.244.0-58.240.247.255 list=region_JiangSu comment="江苏 南通 联通" } on-error={}
 :do { add address=58.240.248.0-58.240.255.255 list=region_JiangSu comment="江苏 南京 联通" } on-error={}
-:do { add address=58.241.0.0-58.241.15.255 list=region_JiangSu comment="江苏 无锡 联通" } on-error={}
-:do { add address=58.241.16.0-58.241.16.255 list=region_JiangSu comment="江苏 无锡 电信" } on-error={}
-:do { add address=58.241.17.0-58.241.47.255 list=region_JiangSu comment="江苏 无锡 联通" } on-error={}
+:do { add address=58.241.0.0-58.241.47.255 list=region_JiangSu comment="江苏 无锡 联通" } on-error={}
 :do { add address=58.241.48.0-58.241.51.255 list=region_JiangSu comment="江苏 徐州 联通" } on-error={}
 :do { add address=58.241.52.0-58.241.58.255 list=region_JiangSu comment="江苏 常州 联通" } on-error={}
 :do { add address=58.241.59.0-58.241.59.255 list=region_JiangSu comment="江苏 盐城 联通" } on-error={}
@@ -863,7 +861,7 @@
 :do { add address=112.85.190.0-112.85.191.255 list=region_JiangSu comment="江苏 南通 联通" } on-error={}
 :do { add address=112.85.192.0-112.85.255.255 list=region_JiangSu comment="江苏 徐州 联通" } on-error={}
 :do { add address=112.86.0.0-112.86.7.255 list=region_JiangSu comment="江苏 苏州 联通" } on-error={}
-:do { add address=112.86.8.0-112.86.8.255 list=region_JiangSu comment="江苏 苏州 教育网" } on-error={}
+:do { add address=112.86.8.0-112.86.8.255 list=region_JiangSu comment="江苏 苏州 未知" } on-error={}
 :do { add address=112.86.9.0-112.86.127.255 list=region_JiangSu comment="江苏 苏州 联通" } on-error={}
 :do { add address=112.86.128.0-112.86.255.255 list=region_JiangSu comment="江苏 南京 联通" } on-error={}
 :do { add address=112.87.0.0-112.87.31.255 list=region_JiangSu comment="江苏 淮安 联通" } on-error={}
@@ -2150,7 +2148,8 @@
 :do { add address=220.196.242.0-220.196.253.255 list=region_JiangSu comment="江苏 泰州 联通" } on-error={}
 :do { add address=220.196.254.0-220.196.255.255 list=region_JiangSu comment="江苏 徐州 联通" } on-error={}
 :do { add address=220.197.0.0-220.197.3.255 list=region_JiangSu comment="江苏 南京 联通" } on-error={}
-:do { add address=220.197.6.0-220.197.31.255 list=region_JiangSu comment="江苏 南京 联通" } on-error={}
+:do { add address=220.197.6.0-220.197.19.255 list=region_JiangSu comment="江苏 南京 联通" } on-error={}
+:do { add address=220.197.21.0-220.197.31.255 list=region_JiangSu comment="江苏 南京 联通" } on-error={}
 :do { add address=220.200.220.0-220.200.220.255 list=region_JiangSu comment="江苏 未知 联通" } on-error={}
 :do { add address=220.207.96.0-220.207.111.255 list=region_JiangSu comment="江苏 南京 联通" } on-error={}
 :do { add address=221.2.194.14 list=region_JiangSu comment="江苏 无锡 联通" } on-error={}
@@ -2249,7 +2248,7 @@
 :do { add address=221.181.186.0-221.181.190.255 list=region_JiangSu comment="江苏 镇江 移动" } on-error={}
 :do { add address=221.181.191.0-221.181.191.255 list=region_JiangSu comment="江苏 宿迁 移动" } on-error={}
 :do { add address=221.181.192.0-221.181.255.255 list=region_JiangSu comment="江苏 南京 移动" } on-error={}
-:do { add address=221.224.0.0-221.224.0.255 list=region_JiangSu comment="江苏 苏州 教育网" } on-error={}
+:do { add address=221.224.0.0-221.224.0.255 list=region_JiangSu comment="江苏 苏州 未知" } on-error={}
 :do { add address=221.224.1.0-221.224.163.33 list=region_JiangSu comment="江苏 苏州 电信" } on-error={}
 :do { add address=221.224.163.35-221.225.255.255 list=region_JiangSu comment="江苏 苏州 电信" } on-error={}
 :do { add address=221.226.0.0-221.226.255.255 list=region_JiangSu comment="江苏 南京 电信" } on-error={}

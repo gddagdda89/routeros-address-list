@@ -408,7 +408,7 @@
 :do { add address=23.12.192.0-23.12.207.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
 :do { add address=23.26.100.0-23.26.101.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
 :do { add address=23.41.128.0-23.41.128.61 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
-:do { add address=23.41.128.62 list=region_TaiWan comment="台湾 台北市 电信" } on-error={}
+:do { add address=23.41.128.62 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
 :do { add address=23.41.128.63-23.41.143.255 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
 :do { add address=23.45.196.0-23.45.199.255 list=region_TaiWan comment="台湾 高雄市 未知" } on-error={}
 :do { add address=23.48.128.0-23.48.143.255 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
@@ -2104,7 +2104,9 @@
 :do { add address=103.206.120.0-103.206.120.255 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
 :do { add address=103.207.252.0-103.207.255.255 list=region_TaiWan comment="台湾 新北市 未知" } on-error={}
 :do { add address=103.208.87.0-103.208.87.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
-:do { add address=103.208.196.0-103.208.197.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
+:do { add address=103.208.196.0-103.208.196.199 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
+:do { add address=103.208.196.200-103.208.196.207 list=region_TaiWan comment="台湾 新北市 未知" } on-error={}
+:do { add address=103.208.196.208-103.208.197.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
 :do { add address=103.214.70.0-103.214.70.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
 :do { add address=103.220.218.0-103.220.219.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
 :do { add address=103.222.248.0-103.222.251.255 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
@@ -2136,8 +2138,8 @@
 :do { add address=103.241.68.0-103.241.71.255 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
 :do { add address=103.243.248.0-103.243.251.255 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
 :do { add address=103.246.208.0-103.246.211.255 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
-:do { add address=103.246.218.0-103.246.219.23 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
-:do { add address=103.246.219.24-103.246.219.31 list=region_TaiWan comment="台湾 新北市 未知" } on-error={}
+:do { add address=103.246.218.0-103.246.219.15 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
+:do { add address=103.246.219.16-103.246.219.31 list=region_TaiWan comment="台湾 新北市 未知" } on-error={}
 :do { add address=103.246.219.32-103.246.219.87 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
 :do { add address=103.246.219.88-103.246.219.95 list=region_TaiWan comment="台湾 新北市 未知" } on-error={}
 :do { add address=103.246.219.96-103.246.219.103 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
@@ -2167,7 +2169,7 @@
 :do { add address=104.115.240.0-104.115.255.255 list=region_TaiWan comment="台湾 台中市 电信" } on-error={}
 :do { add address=104.116.0.0-104.116.19.255 list=region_TaiWan comment="台湾 未知 电信" } on-error={}
 :do { add address=104.116.243.0-104.116.243.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
-:do { add address=104.123.222.236 list=region_TaiWan comment="台湾 台北市 电信" } on-error={}
+:do { add address=104.123.222.236 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
 :do { add address=104.124.16.0-104.124.31.255 list=region_TaiWan comment="台湾 台北市 电信" } on-error={}
 :do { add address=104.132.17.48-104.132.17.51 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
 :do { add address=104.132.17.76-104.132.17.79 list=region_TaiWan comment="台湾 新北市 未知" } on-error={}
@@ -3851,6 +3853,7 @@
 :do { add address=140.235.38.0-140.235.38.255 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
 :do { add address=140.235.39.0-140.235.39.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
 :do { add address=141.11.42.0-141.11.42.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
+:do { add address=141.11.47.0-141.11.47.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
 :do { add address=141.11.86.0-141.11.87.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
 :do { add address=141.98.209.0-141.98.212.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
 :do { add address=141.229.15.0-141.229.15.255 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
@@ -4044,6 +4047,10 @@
 :do { add address=163.128.193.0-163.128.193.255 list=region_TaiWan comment="台湾 云林县 未知" } on-error={}
 :do { add address=163.171.99.0-163.171.99.255 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
 :do { add address=163.244.185.0-163.244.185.255 list=region_TaiWan comment="台湾 台北市 电信" } on-error={}
+:do { add address=164.18.64.64-164.18.64.127 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
+:do { add address=164.18.65.64-164.18.65.127 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
+:do { add address=164.18.225.128-164.18.225.191 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
+:do { add address=164.18.234.128-164.18.234.191 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
 :do { add address=165.99.148.0-165.99.148.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
 :do { add address=165.101.28.0-165.101.29.255 list=region_TaiWan comment="台湾 新竹县 未知" } on-error={}
 :do { add address=165.101.86.0-165.101.89.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
@@ -4782,8 +4789,8 @@
 :do { add address=192.192.12.0-192.192.12.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
 :do { add address=192.192.13.0-192.192.13.255 list=region_TaiWan comment="台湾 新北市 未知" } on-error={}
 :do { add address=192.192.14.0-192.192.14.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
-:do { add address=192.192.15.0-192.192.16.255 list=region_TaiWan comment="台湾 未知 教育网" } on-error={}
-:do { add address=192.192.17.0-192.192.18.255 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
+:do { add address=192.192.15.0-192.192.15.255 list=region_TaiWan comment="台湾 未知 教育网" } on-error={}
+:do { add address=192.192.16.0-192.192.18.255 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
 :do { add address=192.192.19.0-192.192.20.255 list=region_TaiWan comment="台湾 未知 教育网" } on-error={}
 :do { add address=192.192.21.0-192.192.26.255 list=region_TaiWan comment="台湾 桃园市 未知" } on-error={}
 :do { add address=192.192.27.0-192.192.27.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
@@ -7120,7 +7127,9 @@
 :do { add address=211.76.96.0-211.76.96.255 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
 :do { add address=211.76.97.0-211.76.97.255 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
 :do { add address=211.76.98.0-211.76.185.255 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
-:do { add address=211.76.186.0-211.76.187.31 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
+:do { add address=211.76.186.0-211.76.187.15 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
+:do { add address=211.76.187.16-211.76.187.23 list=region_TaiWan comment="台湾 新北市 未知" } on-error={}
+:do { add address=211.76.187.24-211.76.187.31 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
 :do { add address=211.76.187.32-211.76.187.255 list=region_TaiWan comment="台湾 新北市 未知" } on-error={}
 :do { add address=211.76.188.0-211.78.127.255 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
 :do { add address=211.78.128.0-211.78.130.0 list=region_TaiWan comment="台湾 台北市 未知" } on-error={}
@@ -7818,7 +7827,7 @@
 :do { add address=221.169.250.0-221.169.252.255 list=region_TaiWan comment="台湾 未知 电信" } on-error={}
 :do { add address=221.169.253.0-221.169.253.255 list=region_TaiWan comment="台湾 台北市 电信" } on-error={}
 :do { add address=221.169.254.0-221.169.255.255 list=region_TaiWan comment="台湾 未知 电信" } on-error={}
-:do { add address=222.156.0.0-222.157.255.255 list=region_TaiWan comment="台湾 台北市 电信" } on-error={}
+:do { add address=222.156.0.0-222.157.255.255 list=region_TaiWan comment="台湾 台北市 联通" } on-error={}
 :do { add address=222.250.0.0-222.250.128.255 list=region_TaiWan comment="台湾 未知 未知" } on-error={}
 :do { add address=222.250.129.0-222.250.129.255 list=region_TaiWan comment="台湾 台南县 未知" } on-error={}
 :do { add address=222.250.130.0-222.251.127.255 list=region_TaiWan comment="台湾 未知 未知" } on-error={}

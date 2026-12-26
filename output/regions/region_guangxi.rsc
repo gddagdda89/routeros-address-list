@@ -1523,9 +1523,7 @@
 :do { add address=221.7.160.0-221.7.163.255 list=region_GuangXi comment="广西 百色 联通" } on-error={}
 :do { add address=221.7.164.0-221.7.167.255 list=region_GuangXi comment="广西 钦州 联通" } on-error={}
 :do { add address=221.7.168.0-221.7.171.255 list=region_GuangXi comment="广西 河池 联通" } on-error={}
-:do { add address=221.7.172.0-221.7.175.2 list=region_GuangXi comment="广西 北海 联通" } on-error={}
-:do { add address=221.7.175.3 list=region_GuangXi comment="广西 北海 电信" } on-error={}
-:do { add address=221.7.175.4-221.7.176.255 list=region_GuangXi comment="广西 北海 联通" } on-error={}
+:do { add address=221.7.172.0-221.7.176.255 list=region_GuangXi comment="广西 北海 联通" } on-error={}
 :do { add address=221.7.177.0-221.7.179.255 list=region_GuangXi comment="广西 防城港 联通" } on-error={}
 :do { add address=221.7.180.0-221.7.183.255 list=region_GuangXi comment="广西 贵港 联通" } on-error={}
 :do { add address=221.7.184.0-221.7.187.255 list=region_GuangXi comment="广西 贺州 联通" } on-error={}

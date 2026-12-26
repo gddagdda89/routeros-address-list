@@ -650,6 +650,7 @@
 :do { add address=61.235.220.0-61.235.220.255 list=region_ChongQing comment="重庆 万州区 铁通" } on-error={}
 :do { add address=61.235.221.0-61.235.222.255 list=region_ChongQing comment="重庆 未知 铁通" } on-error={}
 :do { add address=61.235.223.0-61.235.223.255 list=region_ChongQing comment="重庆 渝中区 铁通" } on-error={}
+:do { add address=61.242.223.107 list=region_ChongQing comment="重庆 沙坪坝区 联通" } on-error={}
 :do { add address=61.242.224.0-61.242.235.140 list=region_ChongQing comment="重庆 未知 联通" } on-error={}
 :do { add address=61.242.235.141 list=region_ChongQing comment="重庆 沙坪坝区 联通" } on-error={}
 :do { add address=61.242.235.142-61.242.244.255 list=region_ChongQing comment="重庆 未知 联通" } on-error={}
@@ -814,6 +815,7 @@
 :do { add address=115.169.18.0-115.169.18.255 list=region_ChongQing comment="重庆 未知 电信" } on-error={}
 :do { add address=115.173.64.0-115.173.127.255 list=region_ChongQing comment="重庆 未知 鹏博士" } on-error={}
 :do { add address=116.168.29.0-116.168.29.255 list=region_ChongQing comment="重庆 未知 联通" } on-error={}
+:do { add address=116.168.124.0-116.168.124.255 list=region_ChongQing comment="重庆 武隆区 联通" } on-error={}
 :do { add address=117.59.0.0-117.59.81.255 list=region_ChongQing comment="重庆 未知 未知" } on-error={}
 :do { add address=117.59.83.0-117.59.89.255 list=region_ChongQing comment="重庆 未知 未知" } on-error={}
 :do { add address=117.59.91.0-117.59.255.255 list=region_ChongQing comment="重庆 未知 未知" } on-error={}

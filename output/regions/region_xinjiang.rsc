@@ -322,7 +322,7 @@
 :do { add address=59.75.176.0-59.75.183.255 list=region_XinJiang comment="新疆 乌鲁木齐 教育网" } on-error={}
 :do { add address=59.75.224.0-59.75.247.255 list=region_XinJiang comment="新疆 乌鲁木齐 教育网" } on-error={}
 :do { add address=59.81.104.0-59.81.105.255 list=region_XinJiang comment="新疆 乌鲁木齐 联通" } on-error={}
-:do { add address=60.12.88.203 list=region_XinJiang comment="新疆 乌鲁木齐 电信" } on-error={}
+:do { add address=60.12.88.203 list=region_XinJiang comment="新疆 乌鲁木齐 联通" } on-error={}
 :do { add address=60.13.128.0-60.13.139.255 list=region_XinJiang comment="新疆 乌鲁木齐 联通" } on-error={}
 :do { add address=60.13.140.0-60.13.140.255 list=region_XinJiang comment="新疆 哈密 联通" } on-error={}
 :do { add address=60.13.141.0-60.13.141.255 list=region_XinJiang comment="新疆 石河子 联通" } on-error={}
@@ -1100,7 +1100,7 @@
 :do { add address=218.84.254.151-218.84.254.152 list=region_XinJiang comment="新疆 阿克苏地区 电信" } on-error={}
 :do { add address=218.84.254.153-218.84.254.255 list=region_XinJiang comment="新疆 博尔塔拉蒙古自治州 电信" } on-error={}
 :do { add address=218.84.255.0-218.84.255.255 list=region_XinJiang comment="新疆 哈密 电信" } on-error={}
-:do { add address=218.108.128.221 list=region_XinJiang comment="新疆 乌鲁木齐 广电" } on-error={}
+:do { add address=218.108.128.221 list=region_XinJiang comment="新疆 乌鲁木齐 未知" } on-error={}
 :do { add address=218.195.128.0-218.195.147.255 list=region_XinJiang comment="新疆 乌鲁木齐 教育网" } on-error={}
 :do { add address=218.195.148.0-218.195.151.255 list=region_XinJiang comment="新疆 未知 教育网" } on-error={}
 :do { add address=218.195.152.0-218.195.191.255 list=region_XinJiang comment="新疆 乌鲁木齐 教育网" } on-error={}

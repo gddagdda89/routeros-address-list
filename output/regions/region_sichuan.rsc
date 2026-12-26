@@ -32,9 +32,7 @@
 :do { add address=36.136.112.0-36.137.10.255 list=region_SiChuan comment="四川 成都 移动" } on-error={}
 :do { add address=36.170.0.0-36.170.13.255 list=region_SiChuan comment="四川 凉山彝族自治州 移动" } on-error={}
 :do { add address=36.170.14.0-36.170.31.255 list=region_SiChuan comment="四川 未知 移动" } on-error={}
-:do { add address=36.170.32.0-36.170.47.255 list=region_SiChuan comment="四川 成都 移动" } on-error={}
-:do { add address=36.170.48.0-36.170.51.255 list=region_SiChuan comment="四川 成都 电信" } on-error={}
-:do { add address=36.170.52.0-36.170.57.255 list=region_SiChuan comment="四川 成都 移动" } on-error={}
+:do { add address=36.170.32.0-36.170.57.255 list=region_SiChuan comment="四川 成都 移动" } on-error={}
 :do { add address=36.170.58.0-36.170.117.255 list=region_SiChuan comment="四川 未知 移动" } on-error={}
 :do { add address=36.170.118.0-36.170.118.255 list=region_SiChuan comment="四川 凉山彝族自治州 移动" } on-error={}
 :do { add address=36.193.84.0-36.193.97.255 list=region_SiChuan comment="四川 未知 铁通" } on-error={}
@@ -160,7 +158,7 @@
 :do { add address=60.255.11.0-60.255.11.255 list=region_SiChuan comment="四川 未知 广电" } on-error={}
 :do { add address=60.255.12.0-60.255.13.255 list=region_SiChuan comment="四川 宜宾 广电" } on-error={}
 :do { add address=60.255.14.0-60.255.24.255 list=region_SiChuan comment="四川 未知 广电" } on-error={}
-:do { add address=60.255.25.0-60.255.26.255 list=region_SiChuan comment="四川 成都 教育网" } on-error={}
+:do { add address=60.255.25.0-60.255.26.255 list=region_SiChuan comment="四川 成都 广电" } on-error={}
 :do { add address=60.255.27.0-60.255.27.255 list=region_SiChuan comment="四川 广元 广电" } on-error={}
 :do { add address=60.255.28.0-60.255.28.255 list=region_SiChuan comment="四川 德阳 广电" } on-error={}
 :do { add address=60.255.29.0-60.255.29.255 list=region_SiChuan comment="四川 宜宾 广电" } on-error={}
@@ -573,7 +571,7 @@
 :do { add address=112.44.205.0-112.44.205.255 list=region_SiChuan comment="四川 广元 移动" } on-error={}
 :do { add address=112.44.206.0-112.44.255.255 list=region_SiChuan comment="四川 绵阳 移动" } on-error={}
 :do { add address=112.45.0.0-112.45.33.255 list=region_SiChuan comment="四川 泸州 移动" } on-error={}
-:do { add address=112.45.34.0-112.45.35.255 list=region_SiChuan comment="四川 成都 电信" } on-error={}
+:do { add address=112.45.34.0-112.45.35.255 list=region_SiChuan comment="四川 成都 移动" } on-error={}
 :do { add address=112.45.36.0-112.45.63.255 list=region_SiChuan comment="四川 泸州 移动" } on-error={}
 :do { add address=112.45.64.0-112.45.95.255 list=region_SiChuan comment="四川 乐山 移动" } on-error={}
 :do { add address=112.45.96.0-112.45.96.255 list=region_SiChuan comment="四川 未知 移动" } on-error={}

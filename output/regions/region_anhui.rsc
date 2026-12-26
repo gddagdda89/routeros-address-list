@@ -1299,7 +1299,7 @@
 :do { add address=210.51.240.0-210.51.240.127 list=region_AnHui comment="安徽 合肥 联通" } on-error={}
 :do { add address=210.51.240.192-210.51.240.255 list=region_AnHui comment="安徽 合肥 联通" } on-error={}
 :do { add address=210.51.251.240-210.51.251.255 list=region_AnHui comment="安徽 蚌埠 联通" } on-error={}
-:do { add address=210.72.22.0-210.72.22.255 list=region_AnHui comment="安徽 合肥 教育网" } on-error={}
+:do { add address=210.72.22.0-210.72.22.255 list=region_AnHui comment="安徽 合肥 科技网" } on-error={}
 :do { add address=210.72.37.0-210.72.37.255 list=region_AnHui comment="安徽 未知 未知" } on-error={}
 :do { add address=210.72.114.0-210.72.114.255 list=region_AnHui comment="安徽 未知 未知" } on-error={}
 :do { add address=211.70.40.0-211.70.47.255 list=region_AnHui comment="安徽 芜湖 教育网" } on-error={}

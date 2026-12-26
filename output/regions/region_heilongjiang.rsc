@@ -209,7 +209,7 @@
 :do { add address=61.138.21.151-61.138.21.157 list=region_HeiLongJiang comment="黑龙江 大兴安岭地区 联通" } on-error={}
 :do { add address=61.138.21.158 list=region_HeiLongJiang comment="黑龙江 绥化 联通" } on-error={}
 :do { add address=61.138.21.159-61.138.21.161 list=region_HeiLongJiang comment="黑龙江 大兴安岭地区 联通" } on-error={}
-:do { add address=61.138.21.162 list=region_HeiLongJiang comment="黑龙江 绥化 电信" } on-error={}
+:do { add address=61.138.21.162 list=region_HeiLongJiang comment="黑龙江 绥化 联通" } on-error={}
 :do { add address=61.138.21.163-61.138.21.169 list=region_HeiLongJiang comment="黑龙江 大兴安岭地区 联通" } on-error={}
 :do { add address=61.138.21.170 list=region_HeiLongJiang comment="黑龙江 绥化 联通" } on-error={}
 :do { add address=61.138.21.171-61.138.21.173 list=region_HeiLongJiang comment="黑龙江 大兴安岭地区 联通" } on-error={}
@@ -370,9 +370,7 @@
 :do { add address=61.167.23.161-61.167.23.190 list=region_HeiLongJiang comment="黑龙江 佳木斯富锦 联通" } on-error={}
 :do { add address=61.167.23.191-61.167.24.64 list=region_HeiLongJiang comment="黑龙江 佳木斯 联通" } on-error={}
 :do { add address=61.167.24.65-61.167.24.95 list=region_HeiLongJiang comment="黑龙江 佳木斯富锦 联通" } on-error={}
-:do { add address=61.167.24.96-61.167.27.0 list=region_HeiLongJiang comment="黑龙江 佳木斯 联通" } on-error={}
-:do { add address=61.167.27.1-61.167.27.30 list=region_HeiLongJiang comment="黑龙江 佳木斯 电信" } on-error={}
-:do { add address=61.167.27.31-61.167.27.62 list=region_HeiLongJiang comment="黑龙江 佳木斯 联通" } on-error={}
+:do { add address=61.167.24.96-61.167.27.62 list=region_HeiLongJiang comment="黑龙江 佳木斯 联通" } on-error={}
 :do { add address=61.167.27.63-61.167.27.93 list=region_HeiLongJiang comment="黑龙江 佳木斯富锦 联通" } on-error={}
 :do { add address=61.167.27.94-61.167.27.160 list=region_HeiLongJiang comment="黑龙江 佳木斯 联通" } on-error={}
 :do { add address=61.167.27.161-61.167.27.190 list=region_HeiLongJiang comment="黑龙江 佳木斯富锦 联通" } on-error={}
@@ -1258,9 +1256,7 @@
 :do { add address=218.8.187.14 list=region_HeiLongJiang comment="黑龙江 鹤岗 联通" } on-error={}
 :do { add address=218.8.187.15-218.8.187.255 list=region_HeiLongJiang comment="黑龙江 佳木斯 联通" } on-error={}
 :do { add address=218.8.188.0-218.8.189.255 list=region_HeiLongJiang comment="黑龙江 双鸭山 联通" } on-error={}
-:do { add address=218.8.190.0-218.8.190.104 list=region_HeiLongJiang comment="黑龙江 绥化 联通" } on-error={}
-:do { add address=218.8.190.105 list=region_HeiLongJiang comment="黑龙江 绥化 电信" } on-error={}
-:do { add address=218.8.190.106-218.8.199.255 list=region_HeiLongJiang comment="黑龙江 绥化 联通" } on-error={}
+:do { add address=218.8.190.0-218.8.199.255 list=region_HeiLongJiang comment="黑龙江 绥化 联通" } on-error={}
 :do { add address=218.8.200.0-218.8.202.255 list=region_HeiLongJiang comment="黑龙江 牡丹江 联通" } on-error={}
 :do { add address=218.8.203.0-218.8.207.255 list=region_HeiLongJiang comment="黑龙江 七台河 联通" } on-error={}
 :do { add address=218.8.208.0-218.8.209.255 list=region_HeiLongJiang comment="黑龙江 牡丹江 联通" } on-error={}
@@ -1279,9 +1275,7 @@
 :do { add address=218.8.247.0-218.8.247.255 list=region_HeiLongJiang comment="黑龙江 鸡西 联通" } on-error={}
 :do { add address=218.8.248.0-218.8.255.255 list=region_HeiLongJiang comment="黑龙江 哈尔滨 联通" } on-error={}
 :do { add address=218.9.0.0-218.9.26.255 list=region_HeiLongJiang comment="黑龙江 大庆 联通" } on-error={}
-:do { add address=218.9.27.0-218.9.29.154 list=region_HeiLongJiang comment="黑龙江 哈尔滨 联通" } on-error={}
-:do { add address=218.9.29.155 list=region_HeiLongJiang comment="黑龙江 哈尔滨 电信" } on-error={}
-:do { add address=218.9.29.156-218.9.29.255 list=region_HeiLongJiang comment="黑龙江 哈尔滨 联通" } on-error={}
+:do { add address=218.9.27.0-218.9.29.255 list=region_HeiLongJiang comment="黑龙江 哈尔滨 联通" } on-error={}
 :do { add address=218.9.30.0-218.9.31.255 list=region_HeiLongJiang comment="黑龙江 绥化 联通" } on-error={}
 :do { add address=218.9.32.0-218.9.36.255 list=region_HeiLongJiang comment="黑龙江 牡丹江 联通" } on-error={}
 :do { add address=218.9.37.0-218.9.38.255 list=region_HeiLongJiang comment="黑龙江 哈尔滨 联通" } on-error={}
@@ -1370,9 +1364,7 @@
 :do { add address=218.10.137.0-218.10.141.255 list=region_HeiLongJiang comment="黑龙江 齐齐哈尔 联通" } on-error={}
 :do { add address=218.10.142.0-218.10.142.255 list=region_HeiLongJiang comment="黑龙江 大庆 联通" } on-error={}
 :do { add address=218.10.143.0-218.10.144.255 list=region_HeiLongJiang comment="黑龙江 未知 联通" } on-error={}
-:do { add address=218.10.145.0-218.10.147.253 list=region_HeiLongJiang comment="黑龙江 牡丹江 联通" } on-error={}
-:do { add address=218.10.147.254 list=region_HeiLongJiang comment="黑龙江 牡丹江 电信" } on-error={}
-:do { add address=218.10.147.255-218.10.151.255 list=region_HeiLongJiang comment="黑龙江 牡丹江 联通" } on-error={}
+:do { add address=218.10.145.0-218.10.151.255 list=region_HeiLongJiang comment="黑龙江 牡丹江 联通" } on-error={}
 :do { add address=218.10.152.0-218.10.153.255 list=region_HeiLongJiang comment="黑龙江 未知 联通" } on-error={}
 :do { add address=218.10.154.0-218.10.154.255 list=region_HeiLongJiang comment="黑龙江 佳木斯抚远县 联通" } on-error={}
 :do { add address=218.10.155.0-218.10.159.255 list=region_HeiLongJiang comment="黑龙江 佳木斯 联通" } on-error={}
@@ -1516,9 +1508,7 @@
 :do { add address=221.208.45.182 list=region_HeiLongJiang comment="黑龙江 齐齐哈尔 联通" } on-error={}
 :do { add address=221.208.45.183-221.208.45.189 list=region_HeiLongJiang comment="黑龙江 哈尔滨 联通" } on-error={}
 :do { add address=221.208.45.190 list=region_HeiLongJiang comment="黑龙江 齐齐哈尔 联通" } on-error={}
-:do { add address=221.208.45.191-221.208.144.16 list=region_HeiLongJiang comment="黑龙江 哈尔滨 联通" } on-error={}
-:do { add address=221.208.144.17 list=region_HeiLongJiang comment="黑龙江 哈尔滨 电信" } on-error={}
-:do { add address=221.208.144.18-221.208.184.255 list=region_HeiLongJiang comment="黑龙江 哈尔滨 联通" } on-error={}
+:do { add address=221.208.45.191-221.208.184.255 list=region_HeiLongJiang comment="黑龙江 哈尔滨 联通" } on-error={}
 :do { add address=221.208.185.0-221.208.185.169 list=region_HeiLongJiang comment="黑龙江 绥化 联通" } on-error={}
 :do { add address=221.208.185.170 list=region_HeiLongJiang comment="黑龙江 哈尔滨 联通" } on-error={}
 :do { add address=221.208.185.171-221.208.188.255 list=region_HeiLongJiang comment="黑龙江 绥化 联通" } on-error={}
@@ -1599,9 +1589,7 @@
 :do { add address=221.211.224.0-221.211.243.255 list=region_HeiLongJiang comment="黑龙江 佳木斯 联通" } on-error={}
 :do { add address=221.211.244.0-221.211.251.255 list=region_HeiLongJiang comment="黑龙江 齐齐哈尔 联通" } on-error={}
 :do { add address=221.211.252.0-221.212.149.172 list=region_HeiLongJiang comment="黑龙江 哈尔滨 联通" } on-error={}
-:do { add address=221.212.149.174-221.212.158.17 list=region_HeiLongJiang comment="黑龙江 哈尔滨 联通" } on-error={}
-:do { add address=221.212.158.18 list=region_HeiLongJiang comment="黑龙江 哈尔滨 电信" } on-error={}
-:do { add address=221.212.158.19-221.212.255.255 list=region_HeiLongJiang comment="黑龙江 哈尔滨 联通" } on-error={}
+:do { add address=221.212.149.174-221.212.255.255 list=region_HeiLongJiang comment="黑龙江 哈尔滨 联通" } on-error={}
 :do { add address=222.27.128.0-222.27.128.255 list=region_HeiLongJiang comment="黑龙江 哈尔滨 教育网" } on-error={}
 :do { add address=222.27.129.0-222.27.129.255 list=region_HeiLongJiang comment="黑龙江 黑河 教育网" } on-error={}
 :do { add address=222.27.130.0-222.27.130.255 list=region_HeiLongJiang comment="黑龙江 哈尔滨 教育网" } on-error={}

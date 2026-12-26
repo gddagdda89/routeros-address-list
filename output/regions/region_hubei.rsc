@@ -1044,7 +1044,7 @@
 :do { add address=124.15.0.0-124.15.63.255 list=region_HuBei comment="湖北 武汉 鹏博士" } on-error={}
 :do { add address=124.203.176.0-124.203.191.255 list=region_HuBei comment="湖北 武汉 鹏博士" } on-error={}
 :do { add address=124.203.224.0-124.203.227.255 list=region_HuBei comment="湖北 武汉 鹏博士" } on-error={}
-:do { add address=124.240.98.0-124.240.100.255 list=region_HuBei comment="湖北 未知 电信" } on-error={}
+:do { add address=124.240.98.0-124.240.100.255 list=region_HuBei comment="湖北 未知 广电" } on-error={}
 :do { add address=125.220.0.0-125.220.123.255 list=region_HuBei comment="湖北 武汉 教育网" } on-error={}
 :do { add address=125.220.124.0-125.220.125.255 list=region_HuBei comment="湖北 孝感 教育网" } on-error={}
 :do { add address=125.220.126.0-125.220.169.255 list=region_HuBei comment="湖北 武汉 教育网" } on-error={}
@@ -1507,13 +1507,10 @@
 :do { add address=218.200.146.0-218.200.147.255 list=region_HuBei comment="湖北 咸宁 移动" } on-error={}
 :do { add address=218.200.148.0-218.200.150.255 list=region_HuBei comment="湖北 黄石 移动" } on-error={}
 :do { add address=218.200.151.0-218.200.152.255 list=region_HuBei comment="湖北 宜昌 移动" } on-error={}
-:do { add address=218.200.153.0-218.200.154.255 list=region_HuBei comment="湖北 十堰 电信" } on-error={}
-:do { add address=218.200.155.0-218.200.158.255 list=region_HuBei comment="湖北 十堰 移动" } on-error={}
+:do { add address=218.200.153.0-218.200.158.255 list=region_HuBei comment="湖北 十堰 移动" } on-error={}
 :do { add address=218.200.159.0-218.200.159.255 list=region_HuBei comment="湖北 潜江 移动" } on-error={}
 :do { add address=219.72.62.0-219.72.62.255 list=region_HuBei comment="湖北 武汉 未知" } on-error={}
-:do { add address=219.72.198.0-219.72.199.207 list=region_HuBei comment="湖北 武汉 未知" } on-error={}
-:do { add address=219.72.199.208-219.72.199.211 list=region_HuBei comment="湖北 武汉 教育网" } on-error={}
-:do { add address=219.72.199.212-219.72.199.255 list=region_HuBei comment="湖北 武汉 未知" } on-error={}
+:do { add address=219.72.198.0-219.72.199.255 list=region_HuBei comment="湖北 武汉 未知" } on-error={}
 :do { add address=219.138.0.0-219.138.19.255 list=region_HuBei comment="湖北 荆州 电信" } on-error={}
 :do { add address=219.138.20.0-219.138.39.255 list=region_HuBei comment="湖北 宜昌 电信" } on-error={}
 :do { add address=219.138.40.0-219.138.59.255 list=region_HuBei comment="湖北 襄阳 电信" } on-error={}

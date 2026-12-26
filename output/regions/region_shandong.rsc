@@ -79,9 +79,7 @@
 :do { add address=27.219.248.0-27.219.255.255 list=region_ShanDong comment="山东 未知 联通" } on-error={}
 :do { add address=27.220.0.0-27.220.226.255 list=region_ShanDong comment="山东 菏泽 联通" } on-error={}
 :do { add address=27.220.227.0-27.220.255.255 list=region_ShanDong comment="山东 未知 联通" } on-error={}
-:do { add address=27.221.0.0-27.221.19.255 list=region_ShanDong comment="山东 青岛 联通" } on-error={}
-:do { add address=27.221.20.0-27.221.20.255 list=region_ShanDong comment="山东 青岛 电信" } on-error={}
-:do { add address=27.221.21.0-27.221.63.255 list=region_ShanDong comment="山东 青岛 联通" } on-error={}
+:do { add address=27.221.0.0-27.221.63.255 list=region_ShanDong comment="山东 青岛 联通" } on-error={}
 :do { add address=27.221.64.0-27.221.73.255 list=region_ShanDong comment="山东 未知 联通" } on-error={}
 :do { add address=27.221.74.0-27.221.95.255 list=region_ShanDong comment="山东 青岛 联通" } on-error={}
 :do { add address=27.221.96.0-27.221.121.255 list=region_ShanDong comment="山东 济南 联通" } on-error={}
@@ -2119,8 +2117,7 @@
 :do { add address=202.136.58.73-202.136.58.88 list=region_ShanDong comment="山东 青岛 广电" } on-error={}
 :do { add address=202.136.58.89 list=region_ShanDong comment="山东 青岛 未知" } on-error={}
 :do { add address=202.136.58.90-202.136.63.255 list=region_ShanDong comment="山东 青岛 广电" } on-error={}
-:do { add address=202.189.7.0-202.189.7.255 list=region_ShanDong comment="山东 枣庄 电信" } on-error={}
-:do { add address=202.189.8.0-202.189.11.255 list=region_ShanDong comment="山东 枣庄 未知" } on-error={}
+:do { add address=202.189.7.0-202.189.11.255 list=region_ShanDong comment="山东 枣庄 未知" } on-error={}
 :do { add address=202.189.15.0-202.189.15.255 list=region_ShanDong comment="山东 枣庄 未知" } on-error={}
 :do { add address=202.194.0.0-202.194.39.255 list=region_ShanDong comment="山东 济南 教育网" } on-error={}
 :do { add address=202.194.40.0-202.194.47.255 list=region_ShanDong comment="山东 威海 教育网" } on-error={}
@@ -2196,7 +2193,6 @@
 :do { add address=210.52.169.0-210.52.173.255 list=region_ShanDong comment="山东 济南 联通" } on-error={}
 :do { add address=210.72.42.0-210.72.42.255 list=region_ShanDong comment="山东 未知 未知" } on-error={}
 :do { add address=210.72.156.0-210.72.159.255 list=region_ShanDong comment="山东 青岛 教育网" } on-error={}
-:do { add address=210.76.128.0-210.76.159.255 list=region_ShanDong comment="山东 青岛 联通" } on-error={}
 :do { add address=210.77.192.0-210.77.203.42 list=region_ShanDong comment="山东 济南 广电" } on-error={}
 :do { add address=210.77.203.43 list=region_ShanDong comment="山东 济南 未知" } on-error={}
 :do { add address=210.77.203.44-210.77.204.82 list=region_ShanDong comment="山东 济南 广电" } on-error={}

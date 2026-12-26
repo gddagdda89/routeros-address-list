@@ -649,9 +649,7 @@
 :do { add address=117.51.64.0-117.51.127.255 list=region_JiangXi comment="江西 未知 铁通" } on-error={}
 :do { add address=117.51.160.0-117.51.255.255 list=region_JiangXi comment="江西 未知 铁通" } on-error={}
 :do { add address=117.127.0.0-117.127.0.255 list=region_JiangXi comment="江西 吉安 广电" } on-error={}
-:do { add address=117.127.1.0-117.127.15.33 list=region_JiangXi comment="江西 南昌 广电" } on-error={}
-:do { add address=117.127.15.34 list=region_JiangXi comment="江西 南昌 教育网" } on-error={}
-:do { add address=117.127.15.35-117.127.15.255 list=region_JiangXi comment="江西 南昌 广电" } on-error={}
+:do { add address=117.127.1.0-117.127.15.255 list=region_JiangXi comment="江西 南昌 广电" } on-error={}
 :do { add address=117.127.16.0-117.127.23.255 list=region_JiangXi comment="江西 九江 广电" } on-error={}
 :do { add address=117.127.24.0-117.127.31.255 list=region_JiangXi comment="江西 上饶 广电" } on-error={}
 :do { add address=117.127.32.0-117.127.60.255 list=region_JiangXi comment="江西 未知 广电" } on-error={}
@@ -1094,9 +1092,7 @@
 :do { add address=210.35.208.0-210.35.215.255 list=region_JiangXi comment="江西 宜春 教育网" } on-error={}
 :do { add address=210.35.216.0-210.35.223.255 list=region_JiangXi comment="江西 赣州 教育网" } on-error={}
 :do { add address=210.35.224.0-210.35.255.255 list=region_JiangXi comment="江西 南昌 教育网" } on-error={}
-:do { add address=210.51.228.0-210.51.228.229 list=region_JiangXi comment="江西 南昌 联通" } on-error={}
-:do { add address=210.51.228.230-210.51.228.239 list=region_JiangXi comment="江西 南昌 电信" } on-error={}
-:do { add address=210.51.228.240-210.51.228.255 list=region_JiangXi comment="江西 南昌 联通" } on-error={}
+:do { add address=210.51.228.0-210.51.228.255 list=region_JiangXi comment="江西 南昌 联通" } on-error={}
 :do { add address=210.53.8.0-210.53.10.255 list=region_JiangXi comment="江西 南昌 联通" } on-error={}
 :do { add address=210.72.36.0-210.72.36.255 list=region_JiangXi comment="江西 未知 未知" } on-error={}
 :do { add address=211.89.128.0-211.89.128.47 list=region_JiangXi comment="江西 赣州 广电" } on-error={}
